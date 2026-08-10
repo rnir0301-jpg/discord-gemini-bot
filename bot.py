@@ -32,7 +32,7 @@ async def on_message(message):
             try:
                 # 安定版の gemini-1.5-flash を指定
                 response = gemini_client.models.generate_content(
-                    model='gemini-1.5-flash',
+                    model='gemini-2.0-flash',
                     contents=prompt
                 )
                 
